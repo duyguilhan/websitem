@@ -1,9 +1,0 @@
-/* Ek görev 1: Banner rengini temaya uygun gece mavisi/mor tonuyla özelleştirme */
-.banner-ozel {
-  background: linear-gradient(135deg, #1a1a2e, #3a0ca3) !important;
-}
-
-/* Adım 8: Footer yazı aralığı düzenlemesi */
-footer small {
-  letter-spacing: 0.5px;
-}
