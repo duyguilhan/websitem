@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Batı Karadeniz'in İncisi: Düzce</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Özel CSS Dosyası -->
+  <link rel="stylesheet" href="duzce.css" />
+</head>
+<body>
+
+  <!-- 1. ÜST MENÜ (NAVBAR) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#anasayfa">
+        <i class="bi bi-tree-fill text-success me-2"></i>Keşfet Düzce
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#duzceMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="duzceMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#anasayfa">Ana Sayfa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#genel-bakis">Genel Bakış</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gezilecek-yerler">8 İlçe Rotaları</a></li>
+          <li class="nav-item"><a class="nav-link" href="#lezzetler">Yöresel Lezzetler</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeri">Doğa Galerisi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. GİRİŞ BÖLÜMÜ (HERO) -->
+  <header id="anasayfa" class="hero-duzce d-flex align-items-center text-white text-center">
+    <div class="container">
+      <span class="badge bg-success fs-6 px-3 py-2 mb-3 rounded-pill shadow">Batı Karadeniz'in Yeşil Cenneti</span>
+      <h1 class="display-4 fw-bold mb-3 text-success">Düzce'yi Keşfetmeye Hazır Mısın?</h1>
+      <p class="text-dark mb-4 mx-auto" text-dark style="max-width: 720px;">
+        Şelaleleri, uçsuz bucaksız yaylaları, mağaraları, antik kentleri ve eşsiz doğasıyla 8 ilçesiyle saklı bir doğa harikası.
+      </p>
+      <a href="#gezilecek-yerler" class="btn btn-success btn-lg me-2 shadow">
+        <i class="bi bi-compass me-1"></i>8 İlçeyi Keşfet
+      </a>
+      <a href="#genel-bakis" class="btn btn-outline-light btn-lg">Şehri Tanı</a>
+    </div>
+  </header>
+
+  <!-- 3. GENEL BAKIŞ VE ÖNE ÇIKAN ÖZELLİKLER -->
+  <section id="genel-bakis" class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img 
+            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" 
+            alt="Düzce Ormanları" 
+            class="img-fluid rounded-4 shadow"
+          />
+        </div>
+        <div class="col-lg-6">
+          <h6 class="text-success fw-bold text-uppercase">81. İlimiz Düzce</h6>
+          <h2 class="fw-bold mb-3">Doğanın ve Tarihin Buluşma Noktası</h2>
+          <p class="text-muted">
+            1999 yılında Türkiye'nin 81. ili olan Düzce; yemyeşil ormanları, Karadeniz sahil şeridi, mağaraları ve zengin kültürel mozaiği ile dört mevsim ayrı bir güzellik sunar.
+          </p>
+          <p class="text-muted mb-4">
+            Merkez ilçesiyle birlikte Akçakoca, Cumayeri, Çilimli, Gölyaka, Gümüşova, Kaynaşlı ve Yığılca ilçelerinin her birinde farklı bir doğa ve tarih deneyimi yaşayabilirsiniz.
+          </p>
+
+          <!-- Hızlı Bilgi Kutuları -->
+          <div class="row g-3 text-center">
+            <div class="col-4">
+              <div class="p-3 bg-light rounded-3 border">
+                <i class="bi bi-water text-success fs-2"></i>
+                <h5 class="fw-bold mt-2 mb-0">10+</h5>
+                <small class="text-muted">Büyük Şelale</small>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="p-3 bg-light rounded-3 border">
+                <i class="bi bi-geo-alt text-success fs-2"></i>
+                <h5 class="fw-bold mt-2 mb-0">8 İlçe</h5>
+                <small class="text-muted">Zengin Coğrafya</small>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="p-3 bg-light rounded-3 border">
+                <i class="bi bi-bank text-success fs-2"></i>
+                <h5 class="fw-bold mt-2 mb-0">M.Ö. 3. yy</h5>
+                <small class="text-muted">Antik Tarih</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GEZİLECEK YERLER (8 İLÇEDEN 1'ER ROTA) -->
+  <section id="gezilecek-yerler" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h6 class="text-success fw-bold text-uppercase">Her İlçeden Bir Durak</h6>
+        <h2 class="fw-bold">Düzce'nin 8 İlçesinde Gezilecek Yerler</h2>
+        <p class="text-muted">Düzce'nin 8 ilçesinin tamamından özenle seçilmiş en özel doğa ve tarih noktaları</p>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        
+        <!-- 1. MERKEZ -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm place-card">
+            <img 
+              src="https://images.pexels.com/photos/1797161/pexels-photo-1797161.jpeg?auto=compress&cs=tinysrgb&w=800" 
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1555992336-03a23c7b20ee?auto=format&fit=crop&w=800&q=80';"
+              class="card-img-top" 
+              alt="Prusias ad Hypium Antik Kenti" 
+            />
+            <div class="card-body">
+              <span class="badge bg-warning-subtle text-warning mb-2">Tarih & Arkeoloji</span>
+              <h5 class="card-title fw-bold">Prusias ad Hypium Antik Kenti</h5>
+              <p class="card-text text-muted small">
+                Batı Karadeniz'in en iyi korunmuş Roma tiyatrosu, su kemerleri ve mozaikleriyle tarihi günümüze taşır.
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <small class="text-success fw-semibold"><i class="bi bi-pin-map-fill me-1"></i>Merkez (Konuralp)</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. AKÇAKOCA -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm place-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Ceneviz Kalesi ve Sahili" />
+            <div class="card-body">
+              <span class="badge bg-info-subtle text-info mb-2">Deniz & Kale</span>
+              <h5 class="card-title fw-bold">Ceneviz Kalesi ve Plajı</h5>
+              <p class="card-text text-muted small">
+                UNESCO Dünya Mirası Geçici Listesi'ndeki tarihi kale, mavi bayraklı plajları ve Karadeniz manzarasıyla ünlüdür.
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <small class="text-success fw-semibold"><i class="bi bi-pin-map-fill me-1"></i>Akçakoca İlçesi</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. GÖLYAKA -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm place-card">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Güzeldere Şelalesi" />
+            <div class="card-body">
+              <span class="badge bg-success-subtle text-success mb-2">Tabiat Parkı</span>
+              <h5 class="card-title fw-bold">Güzeldere Şelalesi</h5>
+              <p class="card-text text-muted small">
+                120 metre yükseklikten dökülen suları, kayın ormanları ve seyir teraslarıyla Türkiye'nin en yüksek şelalelerindendir.
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <small class="text-success fw-semibold"><i class="bi bi-pin-map-fill me-1"></i>Gölyaka İlçesi</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. CUMAYERİ -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm place-card">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Dokuzdeğirmen Rafting" />
+            <div class="card-body">
+              <span class="badge bg-primary-subtle text-primary mb-2">Rafting & Macera</span>
+              <h5 class="card-title fw-bold">Dokuzdeğirmen & Melen Çayı</h5>
+              <p class="card-text text-muted small">
+                Büyük Melen Çayı üzerinde yer alan Dokuzdeğirmen parkuru, Türkiye'nin en popüler rafting ve doğa sporu merkezidir.
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <small class="text-success fw-semibold"><i class="bi bi-pin-map-fill me-1"></i>Cumayeri İlçesi</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. ÇİLİMLİ -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm place-card">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Arabacı Köyü Seyir Tepesi" />
+            <div class="card-body">
+              <span class="badge bg-success-subtle text-success mb-2">Doğa & Manzara</span>
+              <h5 class="card-title fw-bold">Arabacı Köyü Seyir Tepesi</h5>
+              <p class="card-text text-muted small">
+                Düzce Ovası'nı kuş bakışı izleme imkanı sunan, gün batımı manzarası ve yürüyüş rotalarıyla bilinen huzurlu durak.
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <small class="text-success fw-semibold"><i class="bi bi-pin-map-fill me-1"></i>Çilimli İlçesi</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. GÜMÜŞOVA -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm place-card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Yongalık Yaylası" />
+            <div class="card-body">
+              <span class="badge bg-primary-subtle text-primary mb-2">Yayla & Kamp</span>
+              <h5 class="card-title fw-bold">Yongalık Yaylası</h5>
+              <p class="card-text text-muted small">
+                Gürgen ve çam ormanlarıyla çevrili yayla; sessizliği, temiz havası ve kamp alanlarıyla doğaseverleri ağırlar.
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <small class="text-success fw-semibold"><i class="bi bi-pin-map-fill me-1"></i>Gümüşova İlçesi</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. KAYNAŞLI -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm place-card">
+            <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Topuk Yaylası ve Göleti" />
+            <div class="card-body">
+              <span class="badge bg-success-subtle text-success mb-2">Yayla & Gölet</span>
+              <h5 class="card-title fw-bold">Topuk Yaylası ve Göleti</h5>
+              <p class="card-text text-muted small">
+                1300 metre rakımda sarıçam ormanlarının ortasındaki göleti ve spor tesisleriyle dört mevsim ziyaretçi çeker.
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <small class="text-success fw-semibold"><i class="bi bi-pin-map-fill me-1"></i>Kaynaşlı İlçesi</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. YIĞILCA -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm place-card">
+            <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Sarıkaya Mağarası ve Saklıkent" />
+            <div class="card-body">
+              <span class="badge bg-secondary-subtle text-secondary mb-2">Mağara & Şelale</span>
+              <h5 class="card-title fw-bold">Sarıkaya Mağarası ve Saklıkent</h5>
+              <p class="card-text text-muted small">
+                Milyonlarca yılda oluşan sarkıt-dikitleriyle Sarıkaya Mağarası ve Saklıkent Şelalesi keşfedilmeyi bekleyen doğa harikalarıdır.
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <small class="text-success fw-semibold"><i class="bi bi-pin-map-fill me-1"></i>Yığılca İlçesi</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. YÖRESEL LEZZETLER BÖLÜMÜ -->
+  <section id="lezzetler" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h6 class="text-success fw-bold text-uppercase">Gastronomi</h6>
+        <h2 class="fw-bold">Düzce'nin Yöresel Lezzetleri</h2>
+        <p class="text-muted">Zengin göçmen kültürünün ve Karadeniz mutfağının harmanlandığı eşsiz tatlar</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card border-0 shadow-sm h-100 overflow-hidden">
+            <div class="row g-0 h-100">
+              <div class="col-sm-5">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 object-fit-cover" alt="Düzce Köftesi" />
+              </div>
+              <div class="col-sm-7">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Düzce Köftesi</h5>
+                  <p class="card-text text-muted small">
+                    Özel baharat karışımı ve dana etiyle hazırlanan, odun ateşinde pişirilerek piyaz ve acı sos eşliğinde sunulan coğrafi işaretli meşhur lezzet.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card border-0 shadow-sm h-100 overflow-hidden">
+            <div class="row g-0 h-100">
+              <div class="col-sm-5">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 object-fit-cover" alt="Çerkez Tavuğu ve Mamursa" />
+              </div>
+              <div class="col-sm-7">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Çerkez Tavuğu ve Mamursa</h5>
+                  <p class="card-text text-muted small">
+                    Düzce'nin köklü Kafkas kültüründen gelen; cevizli sosuyla ün salmış Çerkez tavuğu ve mısır unuyla yapılan geleneksel mamursa yemeği.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card border-0 shadow-sm h-100 overflow-hidden">
+            <div class="row g-0 h-100">
+              <div class="col-sm-5">
+                <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 object-fit-cover" alt="Akçakoca Melengücceği Tatlısı" />
+              </div>
+              <div class="col-sm-7">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Akçakoca Melengücceği Tatlısı</h5>
+                  <p class="card-text text-muted small">
+                    Osmanlı döneminden günümüze ulaşan; manda kaymağı, ceviz ve özel hamuruyla hazırlanan çıtır ve şerbetli coğrafi işaretli tatlı.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card border-0 shadow-sm h-100 overflow-hidden">
+            <div class="row g-0 h-100">
+              <div class="col-sm-5">
+                <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 object-fit-cover" alt="Konuralp Pirinci" />
+              </div>
+              <div class="col-sm-7">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Konuralp Pirinci</h5>
+                  <p class="card-text text-muted small">
+                    Yüzyıllardır Konuralp ovasında yetiştirilen, iri taneli yapısıyla Osmanlı saray mutfağına kadar uzanan coğrafi işaretli özel pirinç türü.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+      <div id="duzceCarousel" class="carousel slide rounded-4 overflow-hidden shadow-lg" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#duzceCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#duzceCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#duzceCarousel" data-bs-slide-to="2"></button>
+        </div>
+    <!-- 7. ULAŞIM VE PRATİK GEZİ BİLGİLERİ -->
+  <section id="ulasim" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h6 class="text-success fw-bold text-uppercase">Seyahat Planı</h6>
+        <h2 class="fw-bold">Düzce'ye Nasıl Gidilir & Ne Zaman Gidilmeli?</h2>
+        <p class="text-muted">İstanbul ve Ankara'nın tam ortasında yer alan Düzce'ye ulaşım oldukça kolaydır</p>
+      </div>
+
+      <div class="row g-4 mb-5">
+        <!-- Ulaşım Kartı 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm text-center p-4">
+            <div class="text-success fs-1 mb-3">
+              <i class="bi bi-car-front-fill"></i>
+            </div>
+            <h5 class="fw-bold">İstanbul & Ankara'dan Ulaşım</h5>
+            <p class="text-muted small mb-0">
+              TEM Otoyolu ve D-100 Karayolu üzerinden İstanbul'a yaklaşık <strong>2.5 saat</strong>, Ankara'ya ise <strong>2.5 saat</strong> mesafededir.
+            </p>
+          </div>
+        </div>
+
+        <!-- Ulaşım Kartı 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm text-center p-4">
+            <div class="text-success fs-1 mb-3">
+              <i class="bi bi-sun-fill"></i>
+            </div>
+            <h5 class="fw-bold">En İdeal Ziyaret Zamanı</h5>
+            <p class="text-muted small mb-0">
+              Yayla ve şelale turları için <strong>İlkbahar ve Yaz</strong> ayları; fotoğrafçılık ve doğa yürüyüşleri için ise <strong>Sonbahar</strong> eşsizdir.
+            </p>
+          </div>
+        </div>
+
+        <!-- Ulaşım Kartı 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm text-center p-4">
+            <div class="text-success fs-1 mb-3">
+              <i class="bi bi-compass-fill"></i>
+            </div>
+            <h5 class="fw-bold">Hafta Sonu Rotası</h5>
+            <p class="text-muted small mb-0">
+              1. gün şelaleler ve yaylalar, 2. gün ise Konuralp Antik Kenti ve Akçakoca sahili gezilerek dolu dolu bir hafta sonu geçirilebilir.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Küçük Gezi Rehberi & Bülten Kutusu -->
+      <div class="card border-0 shadow-sm bg-success text-white rounded-4 p-4 p-md-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <h3 class="fw-bold mb-2">Kendi Düzce Rotanı Oluştur!</h3>
+            <p class="mb-0 text-white-50">
+              İlgi alanını seç, e-posta adresini bırak; sana özel hazırlanmış 2 günlük Düzce gezi rehberi ve kamp haritası cebine gelsin.
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <form class="row g-2">
+              <div class="col-12">
+                <select class="form-select" aria-label="İlgi Alanı Seçin">
+                  <option selected>İlgi alanını seç...</option>
+                  <option value="1">Şelaleler ve Doğa Yürüyüşü</option>
+                  <option value="2">Yayla ve Kamp Rotaları</option>
+                  <option value="3">Tarih, Antik Kent ve Kültür</option>
+                  <option value="4">Deniz, Plaj ve Gastronomi</option>
+                </select>
+              </div>
+              <div class="col-8">
+                <input type="email" class="form-control" placeholder="E-posta adresiniz" required />
+              </div>
+              <div class="col-4 d-grid">
+                <button type="submit" class="btn btn-dark fw-semibold">Gönder</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>

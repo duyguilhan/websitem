@@ -1,61 +1,44 @@
-html { scroll-behavior: smooth; }
-section { scroll-margin-top: 70px; }
+/* Yumuşak kaydırma ve sabit menü payı */
+html {
+  scroll-behavior: smooth;
+}
 
-  /* 1. Tüm sayfanın genel arka planı (Çok açık lila/lavanta) */
-  body {
-    background-color: #f8f5fc;
-    color: #2d1b4e;
-  }
+section {
+  scroll-margin-top: 65px;
+}
 
-  /* 2. Yetenekler gibi 'bg-light' kullanılan bölümlerin arka planı */
-  .bg-light {
-    background-color: #efe7fa !important;
-  }
+/* Giriş Bölümü (Hero) Arka Plan Görseli */
+.hero-duzce {
+  min-height: 100vh;
+  background: linear-gradient(rgba(15, 32, 23, 0.65), rgba(15, 32, 23, 0.75)),
+    url("https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=80")
+      center/cover no-repeat;
+}
 
-  /* 3. Proje kartlarının üst kısmındaki ikon arka planı */
-  .bg-primary-subtle {
-    background-color: #e2d1f9 !important;
-  }
+/* Gezilecek Yerler Kart Görselleri Sabit Yükseklik */
+.place-card img {
+  height: 220px;
+  object-fit: cover;
+}
 
-  /* 4. İkonların ve mavi metinlerin mor tonu */
-  .text-primary {
-    color: #7b2cbf !important;
-  }
+/* Kart Hover Efekti */
+.place-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
 
-  /* 5. Kartların genel görünümü */
-  .card {
-    background-color: #ffffff;
-    border: 1px solid #e2d1f9;
-  }
+.place-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}
 
-  /* 6. 'Detay' ve diğer ana butonların rengi */
-  .btn-primary {
-    background-color: #8a4fff !important;
-    border-color: #8a4fff !important;
-  }
+/* Galeri Slider Görsel Yüksekliği */
+.carousel-img {
+  height: 480px;
+  object-fit: cover;
+}
 
-  /* Butonun üzerine fare ile gelindiğindeki (hover) rengi */
-  .btn-primary:hover {
-    background-color: #6c2bd9 !important;
-    border-color: #6c2bd9 !important;
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 300px;
   }
-  /* Büyük giriş (Hero) alanının arka planı */
-  .bg-primary {
-    background-color: #c8b6ff !important; /* Yumuşak pastel mor */
-    color: #2d1b4e !important; /* Açık arka planda yazıların okunması için koyu mor */
-  }
-
-  /* Giriş alanındaki 'İletişim' (btn-outline-light) butonunu görünür yapma */
-  .btn-outline-light {
-    color: #2d1b4e !important;
-    border-color: #2d1b4e !important;
-  }
-
-  .btn-outline-light:hover {
-    background-color: #2d1b4e !important;
-    color: #ffffff !important;
-  }
-  .hero-gradient {
-  /* 135 derecelik açıyla açıktan koyuya yumuşak mor geçişi */
-  background: linear-gradient(135deg, #d8b4fe 0%, #c084fc 50%, #a855f7 100%);
 }
