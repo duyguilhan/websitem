@@ -1,0 +1,44 @@
+/* Yumuşak kaydırma ve sabit menü payı */
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 65px;
+}
+
+/* Giriş Bölümü (Hero) Arka Plan Görseli */
+.hero-duzce {
+  min-height: 100vh;
+  background: linear-gradient(rgba(15, 32, 23, 0.65), rgba(15, 32, 23, 0.75)),
+    url("https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=80")
+      center/cover no-repeat;
+}
+
+/* Gezilecek Yerler Kart Görselleri Sabit Yükseklik */
+.place-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Kart Hover Efekti */
+.place-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.place-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Galeri Slider Görsel Yüksekliği */
+.carousel-img {
+  height: 480px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 300px;
+  }
+}
