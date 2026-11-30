@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>KÖPEKBALIKLARI</title>
+    <style>
+        /* Kenar boşluklarının taşmasını önler */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Genel Sayfa Ayarları */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: grey;
+            margin: 0;
+            padding: 15px;
+            color: #000000;
+            height: 100vh; /* Sayfayı ekran yüksekliğine tam yayar */
+        }
+
+        .container {
+            width: 100%; /* Ekran genişliğine tam yayılır */
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Üst Başlık (Banner) */
+        .banner {
+            background-color: turquoise;
+            color: #000000;
+            text-align: center;
+            padding: 25px 20px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        .banner h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        /* Ana Taşıyıcı */
+        .main-wrapper {
+            display: flex;
+            gap: 15px;
+            flex: 1; /* Kalan tüm ekran yüksekliğini kaplar */
+            min-height: 0;
+        }
+
+        /* Sol Menü Kutusu */
+        .sidebar {
+            width: 260px;
+            background-color: turquoise;
+            padding: 20px;
+            border-radius: 15px;
+            overflow-y: auto;
+        }
+
+        .sidebar h3 {
+            margin-top: 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #000000;
+            font-size: 18px;
+        }
+
+        .sidebar ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Alt Menü (Sınıflandırma) Girintisi */
+        .sidebar ul ul {
+            padding-left: 15px;
+            margin-top: 6px;
+            border-left: 2px solid #000000;
+        }
+
+        /* Menü Linkleri */
+        .sidebar a {
+            display: block;
+            color: #000000;
+            text-decoration: none;
+            padding: 8px 10px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .sidebar ul ul a {
+            font-size: 14px;
+            font-weight: normal;
+            padding: 6px 10px;
+        }
+
+        /* Fare ile üzerine gelince hafif koyulaşma */
+        .sidebar a:hover {
+            background-color: rgba(0, 0, 0, 0.12);
+        }
+
+        /* Sağ İçerik Kutusu */
+        .content {
+            flex: 1;
+            background-color: #e6e6e6;
+            border: 2px solid turquoise;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .content iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Üst Başlık -->
+    <div class="banner">
+        <h1>KÖPEK BALIKLARI HAKKINDA BİLGİLER</h1>
+    </div>
+
+    <div class="main-wrapper">
+        <!-- Sol Menü Kutusu -->
+        <div class="sidebar">
+            <h3>İÇİNDEKİLER</h3>
+            <ul>
+                <li><a href="beslenme.html" target="sag_alan">BESLENME</a></li>
+                <li>
+                    <a href="siniflandirma.html" target="sag_alan">SINIFLANDIRMA</a>
+                    <ul>
+                        <li><a href="hexanchiformes.html" target="sag_alan">Hexanchiformes</a></li>
+                        <li><a href="squalyformes.html" target="sag_alan">Squaliformes</a></li>
+                        <li><a href="pristiophoriformes.html" target="sag_alan">Pristiophoriformes</a></li>
+                        <li><a href="squatiniformes.html" target="sag_alan">Squatiniformes</a></li>
+                        <li><a href="orectolobiformes.html" target="sag_alan">Orectolobiformes</a></li>
+                        <li><a href="lamniformes.html" target="sag_alan">Lamniformes</a></li>
+                        <li><a href="carcharhiniformes.html" target="sag_alan">Carcharhiniformes</a></li>
+                    </ul>
+                </li>
+                <li><a href="yasamalanlari.html" target="sag_alan">YAŞAM ALANLARI</a></li>
+            </ul>
+        </div>
+
+        <!-- Sağ İçerik Kutusu -->
+        <div class="content">
+            <iframe name="sag_alan" src="beslenme.html"></iframe>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

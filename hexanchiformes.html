@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            display: flex;
+            justify-content: space-between; /* Sol (yazılar) ve sağ (resim) arasını açar */
+            align-items: center;            /* Dikeyde ortalar */
+            padding: 0 10%;                 /* Sağdan ve soldan %10 boşluk bırakır */
+            margin: 0;
+            height: 100vh;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        .yazi-alani {
+            max-width: 45%;                 /* Yazının resme çok yaklaşmasını engeller */
+        }
+        .yazi-alani h1 {
+            margin-top: 0;
+            margin-bottom: 15px;            /* Başlık ile altındaki yazı arasına boşluk koyar */
+            font-size: 28px;
+        }
+        .yazi-alani p {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.5;               /* Satır arasını okunaklı yapar */
+        }
+        img {
+            width: 400px;
+            height: auto;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Başlık ve açıklamayı tek kutuya aldık -->
+    <div class="yazi-alani">
+        <h1>HEXANCHİFORMES</h1>
+        <p>Hexanchiformes: Altı veya yedi solungaç yarığına sahip olan ve en ilkel kabul edilen inek köpek balıkları ile fırfırlı köpek balıklarını içerir.</p>
+    </div>
+
+    <!-- Fotoğraf sağda tek başına duruyor -->
+    <img src="images.5.webp" alt="hexanchiformes">
+
+</body>
+</html>
